@@ -1,4 +1,4 @@
-import type { ProgramsRequest, ProgramsResponse } from "@entities/program/IProgram";
+import type { ProgramRequest, ProgramResponse } from "@entities/program/IProgram";
 import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
 
 export const programApi = createApi({
@@ -7,7 +7,7 @@ export const programApi = createApi({
     baseUrl: "https://vbdev.space/frontend-trial/api",
   }),
   endpoints: (builder) => ({
-    getProgram: builder.mutation<ProgramsResponse, ProgramsRequest>({
+    getProgram: builder.mutation<ProgramResponse, ProgramRequest>({
       query: (args) => ({
         url: "/programs",
         method: "POST",

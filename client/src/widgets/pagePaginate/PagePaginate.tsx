@@ -20,7 +20,7 @@ const PagePaginate = ({ countPage, onClick, currentPage = 1 }: PagePaginateCompo
       previousLabel={<Icon name="arrow-left" size={20} />}
       marginPagesDisplayed={2}
       pageCount={countPage}
-      forcePage={currentPage - 1} // Устанавливаем активную страницу (уменьшаем на 1, так как индексация начинается с 0)
+      forcePage={currentPage - 1}
       containerClassName="pagination-container"
       pageClassName="pagination-page"
       pageLinkClassName="pagination-page-link"
