@@ -1,0 +1,32 @@
+@import '../../shared/styles/variables.scss';
+
+.page {
+  width: 1440px;
+  padding: 40px;
+  margin: 0 auto;
+
+  &_title {
+    margin-bottom: 64px;
+  }
+
+  &_wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  &_subjects {
+    width: 973px;
+  }
+}
+
+.input {
+  width: 100%;
+  height: 68px;
+  margin-bottom: 40px;
+}
+
+.filters {
+  width: 355px;
+}

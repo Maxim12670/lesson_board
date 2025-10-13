@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+
+  <symbol viewBox="0 0 24 24" id="search">
+    <path 
+      d="M15 15L21 21M10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10C17 13.866 13.866 17 10 17Z" 
+      stroke="currentColor" 
+      stroke-width="1.5" 
+      stroke-linecap="round" 
+      stroke-linejoin="round"
+      fill="none"
+    />
+  </symbol>
+
+  <symbol viewBox="0 0 24 24" id="chevron-up">
+    <path
+      d="M8 14L12 10L16 14" 
+      stroke="currentColor" 
+      stroke-width="1.5" 
+      stroke-linecap="round" 
+      stroke-linejoin="round"
+      fill="none"
+    />
+  </symbol>
+
+  
+  <symbol viewBox="0 0 24 24" id="chevron-down">
+    <path
+      d="M16 10L12 14L8 10"
+      stroke="currentColor"
+      stroke-width="1.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      fill="none" 
+    />
+  </symbol>
+
+  <symbol viewBox="0 0 24 24" id="check">
+    <path
+      d="M6 12L10.2426 16.2426L18.727 7.75732" 
+      stroke="currentColor" 
+      stroke-width="1.5" 
+      stroke-linecap="round" 
+      stroke-linejoin="round"
+      fill="none"
+    />
+  </symbol>
+
+  <symbol viewBox="0 0 24 24" id="arrow-up-right">
+    <path 
+      d="M7 17L17 7M17 7H9M17 7V15"
+      stroke="currentColor"
+      stroke-width="1.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </symbol>
+
+  <symbol viewBox="0 0 24 24" id="close">
+    <path 
+      d="M18 18L12 12M12 12L6 6M12 12L18 6M12 12L6 18" 
+      stroke="currentColor" 
+      stroke-width="1.5" 
+      stroke-linecap="round" 
+      stroke-linejoin="round"
+    />
+  </symbol>
+
+  <symbol id="arrow-right">
+    <path 
+      d="M5 12H19M19 12L13 6M19 12L13 18"
+      stroke="currentColor" 
+      stroke-width="1.5" 
+      stroke-linecap="round" 
+      stroke-linejoin="round"
+    />
+  </symbol>
+
+  <symbol id="arrow-left">
+      <path 
+        d="M19 12H5M5 12L11 18M5 12L11 6" 
+        stroke="currentColor" 
+        stroke-width="1.5" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"
+      />
+  </symbol>
+</svg>

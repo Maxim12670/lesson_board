@@ -1,0 +1,36 @@
+@import '../../styles/variables.scss';
+
+.searchWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border-radius: 4px;
+}
+
+.icon {
+  color: $c-grey;
+}
+
+.input {
+  width: 100%;
+  height: 100%;
+  padding: 22px 20px 22px 56px;
+  border: 1px solid $c-grey-light;
+  border-radius: inherit;
+
+  &:hover {
+    cursor: pointer;
+  }
+
+  &:focus {
+    border: 1px solid $c-grey-light;
+    outline: none;
+  }
+}
+
+.searchWrapper svg {
+  position: absolute;
+  left: 20px;
+  z-index: 10;
+  pointer-events: none;
+}

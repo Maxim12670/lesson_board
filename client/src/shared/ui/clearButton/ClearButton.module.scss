@@ -1,0 +1,30 @@
+@import "../../styles/variables.scss";
+
+.button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: none;
+  border-radius: 32px;
+  background-color: $c-white;
+  padding: 4px 4px 4px 16px;
+  cursor: pointer;
+
+  &:hover .button_icon {
+    width: 36px;
+    height: 36px;
+    margin-right: 4px;
+  }
+
+  &_icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 100%;
+    background-color: $c-orange;
+    color: $c-white;
+    transition: width .3s ease, height .3s ease, margin-right .3s ease;
+  }
+}

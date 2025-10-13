@@ -1,0 +1,62 @@
+@import '../../shared/styles/variables.scss';
+
+.pagination-container {
+  display: flex;
+  align-items: center;
+  justify-items: center;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin-top: 32px;
+}
+
+.pagination-page-link,
+.pagination-arrow,
+.pagination-break {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+  background-color: $c-white;
+  @include t-body;
+}
+
+.pagination-page-active .pagination-page-link {
+  background-color: $c-orange;
+  color: $c-white;
+}
+
+.pagination-page:hover .pagination-page-link,
+.pagination-arrow:hover,
+.pagination-break:hover,
+.pagination-arrow-container:hover {
+  outline: 1px solid $c-orange;
+  cursor: pointer;
+}
+
+.pagination-arrow-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: $c-white;
+}
+
+.pagination-arrow {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}

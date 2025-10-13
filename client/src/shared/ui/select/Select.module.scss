@@ -1,0 +1,101 @@
+@import '../../styles/variables.scss';
+
+.select {
+  width: 100%;
+  padding: 32px;
+  position: relative;
+  border-radius: 4px;
+  background-color: $c-white;
+}
+
+.button {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: $c-white;
+  border: none;
+  align-items: 'center';
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.icon {
+  pointer-events: none;
+  color: $c-dark;
+}
+
+.list {
+  display: block;
+  margin-top: 32px;
+
+  &_item {
+    list-style: none;
+    margin-bottom: 16px;
+
+    &:last-child {
+      margin-bottom: 0px;
+    }
+  }
+
+  &_button {
+    display: flex;
+    width: 100%;
+    background-color: $c-white;
+    border: none;
+    cursor: pointer;
+
+    &:hover .checkbox {
+      background-color: $c-orange-light;
+      border-color: $c-orange;
+    }
+
+    &:hover .checkbox_select {
+      background-color: $c-orange;
+      border-color: $c-orange;
+    }
+
+    &:active .checkbox {
+      background-color: $c-orange-syper-light;
+      border-color: $c-orange;
+    }
+
+    &:active .checkbox_select {
+      background-color: $c-orange;
+      border-color: $c-orange;
+    }
+  }
+
+  &_hidden {
+    display: none;
+  }
+}
+
+.checkbox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid $c-purple;
+  border-radius: 4px;
+  margin-right: 12px;
+
+  &_icon {
+    color: $c-white;
+  }
+
+  &_select {
+    background-color: $c-purple;
+    color: $c-white;
+  }
+
+  &_disabled {
+    border-color: $c-grey-light;
+    color: #ABAEB3;
+  }
+
+  &_error {
+    border-color: $c-red;
+  }
+}

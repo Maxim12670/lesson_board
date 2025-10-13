@@ -1,0 +1,30 @@
+// ----- fronts
+$f-roboto: Roboto, sans-serif;
+
+// ----- breakpoint
+$bp-desktop: 1024;
+$bp-table: 768;
+$bp-mobile: 320;
+
+// ----- colors
+$c-white: #FFFFFF;
+$c-dark: #232424;
+$c-grey: #858B94;
+$c-grey-light: #DEDEDE;
+$c-grey-syper-light: #F3F3F4;
+$c-red: #D92520;
+$c-red-light: #F9D1CF;
+$c-orange: #FBA637;
+$c-orange-dark: #FF9710;
+$c-orange-light: #FFEAD4;
+$c-orange-syper-light: #FFF4E9;
+$c-purple: #4D2E7B;
+$c-purple-light: #D9D2E6;
+$c-purple-opacity: rgba(77, 46, 123, 0.15);
+
+// ----- text
+@mixin t-body {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
